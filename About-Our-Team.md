@@ -41,7 +41,7 @@ Our platform follows a **Microservices Architecture**, with each business capabi
 |--------------------|--------|----------|---------------|
 | **Ahmed Radwan**   | [GitHub](https://github.com/Ahmed01126) | [LinkedIn](https://www.linkedin.com/in/ahmed-radwan-b1871a234/) | `frontend`, `product-api`, `store-api` |
 | **Mohamed Khaled** | [GitHub](https://github.com/mohamedkhaled123447) | [LinkedIn](https://www.linkedin.com/in/mohamed-khaled-08229b207/) | `frontend`, `bank-api`, `order-api` |
-| **Mazenn Medhat**  | [GitHub](https://github.com/DarkTigerFAF) | [LinkedIn](https://www.linkedin.com/in/mazennmedhat/) | `auth-api`, `api-gateway`, `service-registry`, `security` |
+| **Mazenn Medhat**  | [GitHub](https://github.com/DarkTigerFAF) | [LinkedIn](https://www.linkedin.com/in/mazennmedhat/) | `auth-api`, `api-gateway`, `service-registry`, `frontend` |
 | **Mohamed Hassan** | [GitHub](https://github.com/Mohamed-Hassan-yahya) | [LinkedIn](https://www.linkedin.com/in/mohamed-hassan-b424b223b/) | `product-api`, `store-api`, `frontend` |
 | **Amr Hisham**     | [GitHub](https://github.com/AmrHisham-ui) | [LinkedIn](https://www.linkedin.com/in/amr-hisham-o12/) | `user-api`, `notification-api`, `frontend` |
 
@@ -61,7 +61,7 @@ Our platform follows a **Microservices Architecture**, with each business capabi
 
 This internship was more than just code – it was about ownership, problem-solving, real-world systems thinking, and teamwork. We’re proud to share our journey and code with the open-source community, and we look forward to what comes next.
 
-**→ Want to explore the code?** [Browse our repositories](https://github.com/Fawry-Intern-Team)
+**→ Want to explore the code?** [Browse our repositories](https://github.com/orgs/Fawry-Intern-Team/repositories)
 
 **→ Looking to connect?** Reach out to any of us through GitHub or LinkedIn – we’d love to chat!
 
