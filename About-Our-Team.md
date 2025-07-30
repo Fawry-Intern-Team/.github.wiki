@@ -39,10 +39,10 @@ Our platform follows a **Microservices Architecture**, with each business capabi
 
 | Name               | GitHub | LinkedIn | Contributions |
 |--------------------|--------|----------|---------------|
-| **Ahmed Radwan**   | [GitHub](https://github.com/Ahmed01126) | [LinkedIn](https://www.linkedin.com/in/ahmed-radwan-b1871a234/) | `frontend`, `product-api`, `store-api` |
-| **Mohamed Khaled** | [GitHub](https://github.com/mohamedkhaled123447) | [LinkedIn](https://www.linkedin.com/in/mohamed-khaled-08229b207/) | `frontend`, `bank-api`, `order-api` |
-| **Mazenn Medhat**  | [GitHub](https://github.com/DarkTigerFAF) | [LinkedIn](https://www.linkedin.com/in/mazennmedhat/) | `auth-api`, `api-gateway`, `service-registry`, `frontend` |
-| **Mohamed Hassan** | [GitHub](https://github.com/Mohamed-Hassan-yahya) | [LinkedIn](https://www.linkedin.com/in/mohamed-hassan-b424b223b/) | `product-api`, `store-api`, `frontend` |
+| **Ahmed Radwan**   | [GitHub](https://github.com/Ahmed01126) | [LinkedIn](https://www.linkedin.com/in/ahmed-radwan-b1871a234/) | `product-apistore-api`, `store-api`, `frontend` |
+| **Mohamed Khaled** | [GitHub](https://github.com/mohamedkhaled123447) | [LinkedIn](https://www.linkedin.com/in/mohamed-khaled-08229b207/) | `order-api`, `bank-api`, `api-gateway`, `frontend` |
+| **Mazen Medhat**  | [GitHub](https://github.com/DarkTigerFAF) | [LinkedIn](https://www.linkedin.com/in/mazennmedhat/) | `auth-api`, `api-gateway`, `service-registry`, `frontend` |
+| **Mohamed Hassan** | [GitHub](https://github.com/Mohamed-Hassan-yahya) | [LinkedIn](https://www.linkedin.com/in/mohamed-hassan-b424b223b/) | `store-api`, `product-api`, `frontend` |
 | **Amr Hisham**     | [GitHub](https://github.com/AmrHisham-ui) | [LinkedIn](https://www.linkedin.com/in/amr-hisham-o12/) | `user-api`, `notification-api`, `frontend` |
 
 > 💡 All team members collaborated on the frontend and contributed to debugging, testing, and integration efforts.
